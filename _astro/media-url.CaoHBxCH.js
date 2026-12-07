@@ -1,0 +1,1 @@
+function e(e){let{reviewAsset:t}=window;return t?t(e):e}export{e as t};
